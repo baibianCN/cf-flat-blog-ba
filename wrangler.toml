@@ -1,0 +1,7 @@
+name = "cf-flat-blog"
+main = "src/worker.js"
+compatibility_date = "2026-01-01"
+
+[[kv_namespaces]]
+binding = "BLOG_KV"
+id = "166f09c65ef744cab64210f10272ad10"
